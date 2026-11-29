@@ -18,3 +18,4 @@ Granta Base Types
 uv
 pytest
 synopsys
+SVHCs

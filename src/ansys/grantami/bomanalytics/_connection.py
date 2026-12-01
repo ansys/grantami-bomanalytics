@@ -191,7 +191,7 @@ class Connection(ApiClientFactory):
 
     def _enable_post_retries(self) -> None:
         """
-        Retry transient gateway errors for POST requests as well as idempotent methods.
+        Retry POST requests in addition to idempotent methods.
 
         By default, urllib3 does not retry POST requests. All BoM Analytics queries are read-only POSTs, so retrying
         them is safe. The retry count and backoff configured by ``ansys-openapi-common`` are preserved, and the

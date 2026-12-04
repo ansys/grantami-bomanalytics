@@ -48,7 +48,7 @@ GRANTA_APPLICATION_NAME_HEADER : str
     Identifier used internally by the Granta MI Server.
 """
 
-from typing import TYPE_CHECKING, Any, Dict, List, Optional, Tuple, Union, overload
+from typing import TYPE_CHECKING, Any, Dict, List, Optional, Tuple, Union, cast, overload
 
 from ansys.grantami.bomanalytics_openapi.v2 import api, models
 from ansys.openapi.common import (
@@ -58,6 +58,7 @@ from ansys.openapi.common import (
     SessionConfiguration,
     generate_user_agent,
 )
+from requests.adapters import HTTPAdapter
 
 from ._exceptions import LicensingException
 from ._item_results import ItemResultFactory
@@ -198,7 +199,8 @@ class Connection(ApiClientFactory):
         existing transport adapters are modified in place so the configured request timeout is retained.
         """
         for adapter in self._session.adapters.values():
-            adapter.max_retries = adapter.max_retries.new(allowed_methods=None)
+            http_adapter = cast(HTTPAdapter, adapter)
+            http_adapter.max_retries = http_adapter.max_retries.new(allowed_methods=None)
 
     @staticmethod
     def _test_connection(client: "BomAnalyticsClient") -> None:

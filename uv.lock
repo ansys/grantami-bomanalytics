@@ -183,7 +183,7 @@ wheels = [
 
 [[package]]
 name = "ansys-openapi-common"
-version = "2.4.2"
+version = "2.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyparsing" },
@@ -192,9 +192,9 @@ dependencies = [
     { name = "requests-negotiate-sspi", marker = "sys_platform == 'win32'" },
     { name = "requests-ntlm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/70/be732f2e795583220bbe0ad13fe7c74b3e086d12714d0996e2a9a50c81b8/ansys_openapi_common-2.4.2.tar.gz", hash = "sha256:14b55fef0d5a0976e91f2d9cb20676a69238c19c2f350104dd6739017fd9334c", size = 592371, upload-time = "2026-11-26T13:29:12.3Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/99/5b384c6677c34a4a84e07fe915a173bb693a50fd2dd8fe3531a3924acd0a/ansys_openapi_common-2.5.1.tar.gz", hash = "sha256:d191cd6d47d2d8a62ea84c1f90f2f6029e2e1221ac203676895f2daae299fe90", size = 591366, upload-time = "2026-12-10T09:19:55.827Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/3e/2828c6cca422dec4459df1a4974c485391c86527a8cb399047ca151a7667/ansys_openapi_common-2.4.2-py3-none-any.whl", hash = "sha256:e44ebbc661ac5ddd711e87c772216676f8885f7df4a813a2e4b9f8524eb9742f", size = 36135, upload-time = "2026-11-26T13:29:10.652Z" },
+    { url = "https://files.pythonhosted.org/packages/3f/78/b22d74e1c9e2496836957597215b25089a9d181b6f84a0b3895a9442235e/ansys_openapi_common-2.5.1-py3-none-any.whl", hash = "sha256:0dff373db666969ce5a2e0366b752042b4e9e33eda1db476ff7b1259d7578989", size = 43844, upload-time = "2026-12-10T09:19:54.45Z" },
 ]
 
 [[package]]
